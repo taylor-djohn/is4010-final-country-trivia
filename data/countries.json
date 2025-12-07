@@ -1,0 +1,72 @@
+[
+  {
+    "name": "France",
+    "capital": "Paris",
+    "continent": "Europe",
+    "population": 67970571,
+    "language": "French"
+  },
+  {
+    "name": "Japan",
+    "capital": "Tokyo",
+    "continent": "Asia",
+    "population": 125124000,
+    "language": "Japanese"
+  },
+  {
+    "name": "Brazil",
+    "capital": "Brasília",
+    "continent": "South America",
+    "population": 215313498,
+    "language": "Portuguese"
+  },
+  {
+    "name": "Egypt",
+    "capital": "Cairo",
+    "continent": "Africa",
+    "population": 104124440,
+    "language": "Arabic"
+  },
+  {
+    "name": "Germany",
+    "capital": "Berlin",
+    "continent": "Europe",
+    "population": 83369843,
+    "language": "German"
+  },
+  {
+    "name": "Australia",
+    "capital": "Canberra",
+    "continent": "Oceania",
+    "population": 26068792,
+    "language": "English"
+  },
+  {
+    "name": "Canada",
+    "capital": "Ottawa",
+    "continent": "North America",
+    "population": 39858480,
+    "language": "English"
+  },
+  {
+    "name": "India",
+    "capital": "New Delhi",
+    "continent": "Asia",
+    "population": 1417173173,
+    "language": "Hindi"
+  },
+  {
+    "name": "Mexico",
+    "capital": "Mexico City",
+    "continent": "North America",
+    "population": 128932753,
+    "language": "Spanish"
+  },
+  {
+    "name": "Italy",
+    "capital": "Rome",
+    "continent": "Europe",
+    "population": 58940550,
+    "language": "Italian"
+  }
+]
